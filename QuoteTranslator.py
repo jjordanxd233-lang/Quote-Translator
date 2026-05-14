@@ -6,7 +6,6 @@ def main(page: ft.Page):
     def change_language(e):
         selected_lang = e.control.value
         quote_text.value = quotes[selected_lang]
-        page.update()
 
     ##Page Setup
     page.title = "Avatar Quote Translator"
